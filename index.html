@@ -13,10 +13,10 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Subtle ambient glow + blueprint grid layer -->
+  <!-- Blueprint Grid & Ambient Glow -->
   <div class="bg-grid" aria-hidden="true"></div>
-  <div class="ambient-glow ambient-glow--left" aria-hidden="true"></div>
   <div class="ambient-glow ambient-glow--top" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--bottom-left" aria-hidden="true"></div>
 
   <!-- Top Navigation -->
   <header class="site-header">
@@ -36,46 +36,31 @@
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero">
       <div class="container hero-inner">
+        <span class="hero-badge">SCST1133 &bull; E-PORTFOLIO</span>
         <h1 class="hero-title">Sanjay Raj</h1>
-        <p class="hero-subtitle">
-          Data Engineering Ecosystem &bull; SCST1133 E-Portfolio
-        </p>
+        <p class="hero-subtitle">Data Engineering Ecosystem &bull; SCST1133 E-Portfolio</p>
       </div>
     </section>
 
-    <!-- Professional Profile Card -->
-    <section id="about" class="section-profile">
+    <!-- Professional Profile -->
+    <section id="about" class="section-block">
       <div class="container">
         <div class="glass-card profile-card">
-          <div class="avatar-frame" aria-hidden="true">
-            <!-- Replace with <img src="assets/avatar.jpg" alt="Sanjay Raj" class="avatar-img" /> when ready -->
-            <svg class="avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="40" cy="28" r="13" fill="currentColor" fill-opacity="0.72" />
-              <path
-                d="M16 68C16 54.7452 26.7452 44 40 44C53.2548 44 64 54.7452 64 68"
-                fill="currentColor"
-                fill-opacity="0.72"
-              />
-              <path
-                d="M34 55L40 62L46 55"
-                stroke="#161b24"
-                stroke-width="2.2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
+          <div class="avatar-box" aria-hidden="true">
+            <span class="avatar-initials">SR</span>
           </div>
 
-          <div class="profile-content">
+          <div class="profile-body">
             <h2>Professional Profile</h2>
-            <p class="profile-bio">
+            <p class="profile-text">
               Aspiring Data Engineer and undergraduate passionate about building scalable data pipelines,
               analytics, and data-driven systems. Exploring modern data architectures in the SCST1133 ecosystem.
             </p>
-            <div class="tag-list" aria-label="Core skills">
+
+            <div class="tag-group" aria-label="Skills">
               <span class="tag">Data Engineering</span>
               <span class="tag">Figma Prototyping</span>
               <span class="tag">SQL &amp; ETL</span>
@@ -86,53 +71,51 @@
       </div>
     </section>
 
-    <!-- Selected Work & Reflection Showcase -->
-    <section id="selected-work" class="section-work">
+    <!-- Selected Work & Reflection -->
+    <section id="selected-work" class="section-block section-block--bottom">
       <div class="container">
-        <h2 class="section-heading">Selected Work</h2>
+        <h2 class="section-title">Selected Work</h2>
 
-        <div class="work-grid">
-          <!-- Featured Left Card with Gradient Border Glow -->
-          <article class="featured-border-wrap">
+        <div class="bento-grid">
+          <!-- Featured Prototype Showcase -->
+          <article class="gradient-frame">
             <div class="featured-card">
-              <h3 class="featured-title">Design Thinking &amp; Figma Prototype</h3>
+              <div class="featured-top">
+                <h3>Design Thinking &amp; Figma Prototype</h3>
+                <span class="status-pill">Interactive UI</span>
+              </div>
 
-              <div class="prototype-frame">
-                <!-- Replace src with your actual Figma prototype screenshot -->
+              <div class="preview-stage">
+                <!-- Replace src with your actual prototype image path (e.g., assets/prototype.png) -->
                 <img
-                  src="YOUR_FIGMA_SCREENSHOT_HERE.jpg"
+                  src="assets/prototype-preview.png"
                   alt="Dashboard and analytics prototype designed in Figma for the Data Ecosystem Platform"
-                  class="prototype-img"
+                  class="preview-img"
                 />
+                <div class="preview-caption">
+                  Dashboard and analytics prototype designed in Figma for the Data Ecosystem Platform
+                </div>
               </div>
             </div>
           </article>
 
-          <!-- Right Column: Artifact Details + Course Reflection -->
-          <div class="side-stack">
-            <article class="glass-card side-card">
-              <div class="card-header-row">
-                <span class="card-icon" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z" />
-                    <path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z" />
-                    <path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z" />
-                    <path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z" />
-                    <path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z" />
-                  </svg>
-                </span>
+          <!-- Right Column Cards -->
+          <div class="right-column">
+            <article class="glass-card detail-card">
+              <div class="detail-head">
+                <span class="icon-badge" aria-hidden="true">&#9670;</span>
                 <div>
                   <h3>Design Thinking &amp; Figma</h3>
-                  <p class="card-kicker">Interactive Prototype for Data Ecosystem Platform</p>
+                  <p class="detail-subtitle">Interactive Prototype for Data Ecosystem Platform</p>
                 </div>
               </div>
 
-              <p class="card-copy">
+              <p class="detail-copy">
                 Designed a complete user-centric prototype mapping data workflows, interactive
                 visualization dashboards, and pipeline orchestration flows.
               </p>
 
-              <div class="tag-list">
+              <div class="tag-group">
                 <span class="tag">Figma</span>
                 <span class="tag">User Research</span>
                 <span class="tag">Data UI/UX</span>
@@ -140,20 +123,16 @@
               </div>
             </article>
 
-            <article id="reflection" class="glass-card side-card">
-              <div class="card-header-row">
-                <span class="card-icon" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                    <polyline points="14 2 14 8 20 8" />
-                    <line x1="16" y1="13" x2="8" y2="13" />
-                    <line x1="16" y1="17" x2="8" y2="17" />
-                  </svg>
-                </span>
-                <h3>Course Reflection</h3>
+            <article id="reflection" class="glass-card detail-card">
+              <div class="detail-head">
+                <span class="icon-badge icon-badge--teal" aria-hidden="true">&#9783;</span>
+                <div>
+                  <h3>Course Reflection</h3>
+                  <p class="detail-subtitle">SCST1133 Key Takeaways</p>
+                </div>
               </div>
 
-              <p class="card-copy">
+              <p class="detail-copy">
                 Synthesizing knowledge across database management, ETL pipelines, distributed computing,
                 and user-centric design. Key takeaways: iterative prototyping, data architecture best
                 practices, and collaborative ecosystem thinking.
@@ -168,25 +147,11 @@
   <!-- Footer -->
   <footer id="contact" class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-copy">&copy; 2026 Sanjay Raj &bull; SCST1133 Data Engineering Ecosystem</p>
-
-      <div class="social-links" aria-label="Social Links">
-        <a href="https://twitter.com" target="_blank" rel="noreferrer" aria-label="Twitter">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z" />
-          </svg>
-        </a>
-        <a href="https://dribbble.com" target="_blank" rel="noreferrer" aria-label="Dribbble">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="10" />
-            <path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32" />
-          </svg>
-        </a>
-        <a href="https://github.com/sanjayraj2" target="_blank" rel="noreferrer" aria-label="GitHub">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
-          </svg>
-        </a>
+      <p class="footer-text">&copy; 2026 Sanjay Raj &bull; SCST1133 Data Engineering Ecosystem</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#selected-work">Work</a>
+        <a href="#reflection">Reflection</a>
       </div>
     </div>
   </footer>
